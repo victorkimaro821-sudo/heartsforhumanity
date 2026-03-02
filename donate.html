@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donate - Hearts For Humanity</title>
+<style>
+/* RESET & BASE */
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#f4f7fb;color:#333;line-height:1.6;}
+.container{width:90%;max-width:1200px;margin:auto;}
+
+/* BUTTONS */
+.btn-red{background:#e53935;color:white;padding:12px 25px;border-radius:6px;transition:0.3s;display:inline-block;}
+.btn-red:hover{background:#d32f2f;transform:scale(1.05);}
+.btn-green{background:#2e7d32;color:white;padding:12px 25px;border-radius:6px;transition:0.3s;}
+.btn-green:hover{background:#276127;transform:scale(1.05);}
+.btn-blue{background:#1e88e5;color:white;padding:12px 25px;border-radius:6px;transition:0.3s;}
+.btn-blue:hover{background:#1565c0;transform:scale(1.05);}
+
+/* HEADER */
+header{background:white;box-shadow:0 2px 10px rgba(0,0,0,0.05);padding:15px 0;margin-bottom:30px;}
+.nav{display:flex;justify-content:space-between;align-items:center;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;}
+.logo img{height:40px;}
+nav ul{display:flex;list-style:none;gap:25px;align-items:center;}
+nav a{text-decoration:none;color:#333;font-weight:500;}
+
+/* HERO SECTION */
+.hero{background:#e53935;color:white;padding:80px 20px;text-align:center;border-radius:10px;margin-bottom:50px;}
+.hero h1{font-size:36px;margin-bottom:20px;}
+.hero p{font-size:18px;}
+
+/* DONATE OPTIONS */
+.donate-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px;margin-bottom:50px;}
+.donate-card{background:white;padding:25px;border-radius:10px;box-shadow:0 5px 15px rgba(0,0,0,0.05);text-align:center;transition:transform 0.3s, box-shadow 0.3s;}
+.donate-card:hover{transform:translateY(-5px);box-shadow:0 8px 25px rgba(0,0,0,0.1);}
+.donate-card h3{margin-bottom:15px;color:#e53935;}
+.donate-card p{font-size:18px;font-weight:500;}
+
+/* CTA */
+.cta{background:#1e88e5;color:white;padding:40px 20px;text-align:center;border-radius:10px;margin-bottom:50px;}
+.cta a{margin-top:20px;display:inline-block;}
+
+/* FOOTER */
+footer{background:#1c2b3a;color:white;padding:20px 0;text-align:center;font-size:14px;}
+footer p{margin:5px 0;}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+    .hero h1{font-size:28px;}
+    .hero p{font-size:16px;}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="container nav">
+    <div class="logo">
+      <img src="https://i.postimg.cc/9QdQ3yFM/file-00000000952c71fd991366184d438677.png" alt="Hearts for Humanity Logo">
+      <span>Hearts For Humanity</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#donate-options" class="btn-red">Donate</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Support Our Mission</h1>
+  <p>Your donation helps us provide education, food, and care for orphans, women, and the elderly across Tanzania.</p>
+  <a href="#donate-options" class="btn-green">Donate Now</a>
+</section>
+
+<!-- DONATE OPTIONS -->
+<section id="donate-options" class="container">
+  <h2 style="text-align:center;margin-bottom:40px;">Donation Options</h2>
+  <div class="donate-grid">
+    <div class="donate-card">
+      <h3>M-Pesa</h3>
+      <p>+255 748 534 649</p>
+      <a href="https://www.safaricom.co.tz/personal/m-pesa" target="_blank" class="btn-red">Pay via M-Pesa</a>
+    </div>
+    <div class="donate-card">
+      <h3>Airtel Money</h3>
+      <p>+255 780 282 646</p>
+      <a href="https://www.airtel.co.tz/money" target="_blank" class="btn-red">Pay via Airtel Money</a>
+    </div>
+    <div class="donate-card">
+      <h3>Tigo Pesa / Bank</h3>
+      <p>Account / Number: _________</p>
+      <a href="#" class="btn-red">Bank Transfer Details</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta container">
+  <h2>Want to Make a Bigger Impact?</h2>
+  <p>Join our community as a volunteer or partner with us to reach more people in need.</p>
+  <a href="index.html" class="btn-blue">Back to Home</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>📍 Babati, Manyara – Tanzania</p>
+  <p>📞 +255 748 534 649</p>
+  <p>✉ forhumanityheart117@gmail.com</p>
+</footer>
+
+</body>
+</html>
